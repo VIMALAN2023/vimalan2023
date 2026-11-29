@@ -42,7 +42,7 @@ Open-source rebuilds of the kinds of systems I build at work, using public data 
 | [**ai-meeting-analyzer**](https://github.com/VIMALAN2023/ai-meeting-analyzer) | Meeting audio to transcript to multi-agent analysis to automatic minutes email. CrewAI, Gemini, Langfuse tracing |
 | [**medical-llm-lora**](https://github.com/VIMALAN2023/medical-llm-lora) | QLoRA fine-tuning of Llama 3.2 3B for medical Q&A, with base vs fine-tuned comparison. PEFT, TRL, bitsandbytes |
 | [**telco-churn-mlops**](https://github.com/VIMALAN2023/telco-churn-mlops) | End-to-end MLOps: XGBoost, MLflow tracking, FastAPI and Gradio, CI/CD to AWS ECS Fargate behind an ALB |
-| [**ECOMMERCE_FABRIC_LAKEHOUSE**](https://github.com/VIMALAN2023/ECOMMERCE_FABRIC_LAKEHOUSE) | Medallion lakehouse (Bronze, Silver, Gold) for a Customer 360 view on Microsoft Fabric, ADLS Gen2 and Power BI |
+| [**ecommerce_fabric_lakehouse**](https://github.com/VIMALAN2023/ecommerce_fabric_lakehouse) | Medallion lakehouse (Bronze, Silver, Gold) for a Customer 360 view on Microsoft Fabric, ADLS Gen2 and Power BI |
 
 ---
 
