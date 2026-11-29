@@ -1,4 +1,4 @@
-<h1 align="center">Vimalan S</h1>
+<h1 align="center">VIMALAN S</h1>
 <h3 align="center">Senior AI Engineer · Generative AI · Agentic Systems · RAG</h3>
 
 <p align="center">
