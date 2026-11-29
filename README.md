@@ -29,7 +29,7 @@ Open-source rebuilds of the kinds of systems I build at work, using public data 
 |---|---|---|---|
 | **Agentic AI Platform** | Multi-agent orchestration with MCP tool servers, tracing and Kubernetes deployment | AutoGen · MCP · FastAPI · K8s | 🛠️ In progress |
 | **Conversational Shopping Assistant** | Voice and text product discovery with tool-calling agents | AutoGen · FastAPI · React | 🛠️ In progress |
-| **Enterprise Agentic RAG** | Multilingual RAG with hybrid search, reranking, citations and fallback when confidence is low | LangGraph · Qdrant · FastAPI | 🛠️ In progress |
+| [**Enterprise Agentic RAG**](https://github.com/VIMALAN2023/enterprise-agentic-rag) | Multilingual RAG with hybrid search, reranking, citations and fallback when confidence is low | LangGraph · Qdrant · FastAPI | 🛠️ In progress |
 | **NL-to-SQL Analytics Agent** | Questions to validated SQL to charts, with query-cost guards | LangGraph · Gemini · BigQuery | 🛠️ In progress |
 | **Customer 360 Data Platform** | Multi-source ETL into an analytics-ready customer view | PySpark · AWS · Redshift | 🛠️ In progress |
 
