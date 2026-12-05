@@ -27,10 +27,10 @@ Open-source rebuilds of the kinds of systems I build at work, using public data 
 
 | Project | What it shows | Stack | Status |
 |---|---|---|---|
-| **Agentic AI Platform** | Multi-agent orchestration with MCP tool servers, tracing and Kubernetes deployment | AutoGen · MCP · FastAPI · K8s | 🛠️ In progress |
-| **Conversational Shopping Assistant** | Voice and text product discovery with tool-calling agents | AutoGen · FastAPI · React | 🛠️ In progress |
+| [**Spanlight**](https://github.com/VIMALAN2023/spanlight) | Observability for multi-agent LLM systems: OpenTelemetry traces across agents and MCP tools, LLM-as-judge, SLOs and cost per model | OpenTelemetry · MCP · ClickHouse · FastAPI · React | ✅ Live |
+| [**Threadwise**](https://github.com/VIMALAN2023/threadwise) | Multi-agent AI stylist: voice, text and photo shopping, outfit building, orders and returns | AutoGen · MCP · FastAPI · React | ✅ Live |
 | [**Enterprise Agentic RAG**](https://github.com/VIMALAN2023/enterprise-agentic-rag) | Multilingual RAG with hybrid search, reranking, citations and fallback when confidence is low | LangGraph · Qdrant · FastAPI | ✅ Live |
-| **NL-to-SQL Analytics Agent** | Questions to validated SQL to charts, with query-cost guards | LangGraph · Gemini · BigQuery | 🛠️ In progress |
+| **QueryLens** | NL-to-SQL analytics agent: questions to validated SQL to charts, with query-cost guards | LangGraph · Gemini · BigQuery | 🛠️ In progress |
 | **Customer 360 Data Platform** | Multi-source ETL into an analytics-ready customer view | PySpark · AWS · Redshift | 🛠️ In progress |
 
 ---
