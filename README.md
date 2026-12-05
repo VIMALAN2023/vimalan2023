@@ -30,7 +30,7 @@ Open-source rebuilds of the kinds of systems I build at work, using public data 
 | [**Spanlight**](https://github.com/VIMALAN2023/spanlight) | Observability for multi-agent LLM systems: OpenTelemetry traces across agents and MCP tools, LLM-as-judge, SLOs and cost per model | OpenTelemetry · MCP · ClickHouse · FastAPI · React | ✅ Live |
 | [**Threadwise**](https://github.com/VIMALAN2023/threadwise) | Multi-agent AI stylist: voice, text and photo shopping, outfit building, orders and returns | AutoGen · MCP · FastAPI · React | ✅ Live |
 | [**Enterprise Agentic RAG**](https://github.com/VIMALAN2023/enterprise-agentic-rag) | Multilingual RAG with hybrid search, reranking, citations and fallback when confidence is low | LangGraph · Qdrant · FastAPI | ✅ Live |
-| **QueryLens** | NL-to-SQL analytics agent: questions to validated SQL to charts, with query-cost guards | LangGraph · Gemini · BigQuery | 🛠️ In progress |
+| [**QueryLens**](https://github.com/VIMALAN2023/querylens) | NL-to-SQL analytics agent: questions to validated SQL to charts, with query-cost guards and follow-up memory | LangGraph · Gemini · DuckDB · React | ✅ Live |
 | **Customer 360 Data Platform** | Multi-source ETL into an analytics-ready customer view | PySpark · AWS · Redshift | 🛠️ In progress |
 
 ---
